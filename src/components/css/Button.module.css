@@ -1,0 +1,51 @@
+@font-face {
+  font-family: "RobotoSlab";
+  src: url("../fonts/RobotoSlab-VariableFont_wght.ttf") format("truetype");
+  font-display: swap;
+  font-weight: 100 900;
+}
+html {
+  font-size: 10px;
+}
+
+body {
+  font-family: "RobotoSlab", Sans-serif;
+}
+
+a {
+  color: #000;
+}
+
+.none {
+  display: none;
+}
+
+.container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.hero-button {
+  display: inline-block;
+  text-align: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 19px 37px;
+  font-size: 2rem;
+  border-radius: 12px;
+  background: #E53E3E;
+  color: #FFFFFF;
+  font-family: "RobotoSlab", Sans-serif;
+  letter-spacing: 1.1%;
+  font-weight: 500;
+  -webkit-transition: 0.2s ease-out;
+  transition: 0.2s ease-out;
+  cursor: pointer;
+}
+.hero-button:hover {
+  -webkit-transform: scale(1.05);
+          transform: scale(1.05);
+}

@@ -1,0 +1,210 @@
+@import '../../styles/variables';
+
+.gallery {
+    background-color: #ffffff;
+
+    .gallery__inner {
+        display: flex;
+        justify-content: center;
+        padding-top: 40px;
+        flex-direction: column;
+
+        .gallery-title {
+            font-size: $font-size-x;
+            font-weight: 600;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .gallery__slider {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            width: 100%;
+
+            .gallery__image-container {
+                display: flex;
+                justify-content: center;
+                flex: 1;
+                transition: opacity 0.3s ease; // плавная смена прозрачности
+
+                .gallery__image {
+                    animation: slideIn 0.3s ease;
+                    width: 1060px;
+                    height: 600px;
+                    display: block;
+                    object-fit: cover;
+                }
+
+                @keyframes slideIn {
+                    from {
+                        opacity: 0;
+                        transform: translateX(20px);
+                    }
+
+                    to {
+                        opacity: 1;
+                        transform: translateX(0);
+                    }
+                }
+
+                .fade-in {
+                    opacity: 1;
+                }
+
+                img {
+                    width: 1060px;
+                    height: 600px;
+                    display: block;
+                    object-fit: cover;
+                }
+            }
+
+            .gallery__arrow {
+                width: 75px;
+                height: 75px;
+                border-radius: 50px;
+                background-color: #ff8989;
+                transition: all 0.3s ease;
+                border: none;
+                cursor: pointer;
+
+                &:hover {
+                    background-color: #ff0000;
+                }
+            }
+        }
+
+        .gallery__pagination {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            margin-top: 30px;
+
+            .gallery__dot {
+                width: 50px;
+                height: 36px;
+                border-radius: 15px;
+                background-color: #ccc;
+                cursor: pointer;
+                transition: background-color 0.3s;
+
+                &.active {
+                    background-color: #0066cc; // замени на свою переменную
+                }
+
+                &:hover {
+                    background-color: #999;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .gallery {
+        background-color: #ffffff;
+
+        .gallery__inner {
+            display: flex;
+            justify-content: center;
+            padding-top: 40px;
+            flex-direction: column;
+
+            .gallery-title {
+                font-size: $font-size-x;
+                font-weight: 600;
+                margin-bottom: 40px;
+                text-align: center;
+            }
+
+            .gallery__slider {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                gap: 20px;
+                width: 100%;
+
+                .gallery__image-container {
+                    display: flex;
+                    justify-content: center;
+                    flex: 1;
+                    transition: opacity 0.3s ease; // плавная смена прозрачности
+
+                    .gallery__image {
+                        animation: slideIn 0.3s ease;
+                        width: 1060px;
+                        height: 400px;
+                        display: block;
+                        object-fit: cover;
+                    }
+
+                    @keyframes slideIn {
+                        from {
+                            opacity: 0;
+                            transform: translateX(20px);
+                        }
+
+                        to {
+                            opacity: 1;
+                            transform: translateX(0);
+                        }
+                    }
+
+                    .fade-in {
+                        opacity: 1;
+                    }
+
+                    img {
+                        width: 1060px;
+                        height: 600px;
+                        display: block;
+                        object-fit: cover;
+                    }
+                }
+
+                .gallery__arrow {
+                    display: none;
+                    width: 75px;
+                    height: 75px;
+                    border-radius: 50px;
+                    background-color: #ff8989;
+                    transition: all 0.3s ease;
+                    border: none;
+                    cursor: pointer;
+
+                    &:hover {
+                        background-color: #ff0000;
+                    }
+                }
+            }
+
+            .gallery__pagination {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 30px;
+                margin-top: 30px;
+
+                .gallery__dot {
+                    width: 50px;
+                    height: 36px;
+                    border-radius: 15px;
+                    background-color: #ccc;
+                    cursor: pointer;
+                    transition: background-color 0.3s;
+
+                    &.active {
+                        background-color: #0066cc; // замени на свою переменную
+                    }
+
+                    &:hover {
+                        background-color: #999;
+                    }
+                }
+            }
+        }
+    }
+}

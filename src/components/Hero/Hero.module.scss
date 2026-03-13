@@ -1,0 +1,83 @@
+@import '../../styles/variables';
+
+.hero {
+  position: relative; // нужно для псевдоэлемента
+  background-size: cover;
+  background-position: center;
+  height: 720px;
+
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); // чёрный полупрозрачный слой
+    z-index: 1;
+  }
+}
+
+// Чтобы контент был поверх затемнения
+.hero__inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 40px;
+  color: $clr-primary-white;
+
+  .hero-subtitle {
+    font-size: $font-size-l;
+    letter-spacing: 1.3%;
+    font-weight: 400;
+    text-shadow: 5px 5px 4px rgba(0, 0, 0, 0.5);
+    max-width: 758px;
+    text-align: center;
+  }
+
+  .hero-title {
+    margin-top: 149px;
+    font-size: $font-size-xx;
+    text-align: center;
+    font-weight: 600;
+    letter-spacing: 1.1%;
+    text-shadow: 7px 7px 4px rgba(0, 0, 0, 0.5);
+    max-width: 758px;
+  }
+}
+
+@media (max-width: 650px) {
+  .hero__inner {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+    color: $clr-primary-white;
+
+    .hero-subtitle {
+      font-size: $font-size-ss;
+      letter-spacing: 1.3%;
+      font-weight: 400;
+      text-shadow: 5px 5px 4px rgba(0, 0, 0, 0.5);
+      max-width: 758px;
+      text-align: center;
+    }
+
+    .hero-title {
+      margin-top: 149px;
+      font-size: $font-size-ll;
+      text-align: center;
+      font-weight: 600;
+      letter-spacing: 1.1%;
+      text-shadow: 7px 7px 4px rgba(0, 0, 0, 0.5);
+      max-width: 758px;
+    }
+  }
+}

@@ -1,0 +1,21 @@
+@import '../../styles/variables';
+
+.hero-button {
+    display: inline-block;
+    text-align: center;
+    align-items: center;
+    padding: 19px 37px;
+    font-size: $font-size-m;
+    border-radius: 12px;
+    background: $clr-primary-red;
+    color: $clr-primary-white;
+    font-family: $family-primary;
+    letter-spacing: 1.1%;
+    font-weight: 500;
+    transition: 0.2s ease-out;
+    cursor: pointer;
+
+    &:hover {
+        transform: scale(1.05);
+    }
+}

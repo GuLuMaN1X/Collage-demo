@@ -1,0 +1,79 @@
+@font-face {
+    font-family: 'RobotoSlab';
+    src: url('../fonts/RobotoSlab-VariableFont_wght.ttf') format('truetype');
+    font-display: swap;
+    font-weight: 100 900;
+}
+
+$clr-primary-black: #000;
+$clr-primary-white: #FFFFFF;
+$clr-primary-red: #E53E3E;
+$clr-primary-grey: #4A5568;
+$clr-primary-dark-blue: #37578E;
+$clr-primary-medium-grey: #6D6E76;
+$clr-primary-dark-grey: #4C4C4C;
+$clr-primary-lavendar: #F4F0F8;
+$clr-primary-light-yellow: #FBF6EA;
+
+$font-size-s: 1.4rem;
+$font-size-ss: 1.6rem;
+$font-size-m: 2.0rem;
+$font-size-l: 2.4rem;
+$font-size-ll: 2.8rem;
+$font-size-lll: 3.6rem;
+$font-size-x: 4.8rem;
+$font-size-xx: 5.6rem;
+
+$margin-xxsmall: 1rem;
+$margin-xsmall: 2rem;
+$margin-small: 3rem;
+$margin-regular: 4rem;
+$margin-medium: 5rem;
+$margin-xmedium: 6rem;
+$margin-xxmedium: 7rem;
+$margin-large: 10rem;
+
+$padding-xxsmall: 1rem;
+$padding-xsmall: 2rem;
+$padding-small: 3rem;
+$padding-regular: 4rem;
+$padding-medium: 5rem;
+$padding-xmedium: 6rem;
+$padding-xxmedium: 7rem;
+$padding-large: 10rem;
+
+$transition-fast: 0.3s ease-in-out;
+$transition-medium: 0.5s ease-in-out;
+$transition-long: 0.8s ease-in-out;
+
+$family-primary: 'RobotoSlab', Sans-serif;
+
+$container-width: 1440px;
+
+//html
+html {
+    font-size: 10px;
+}
+
+body {
+    font-family: $family-primary;
+}
+
+a {
+    color: $clr-primary-black;
+}
+
+//none
+.none {
+    display: none;
+}
+
+.container {
+    max-width: $container-width; // Твоя цель на десктопе
+    width: 100%; // Всегда тянется
+    margin: 0 auto; // Центрирует
+    padding: 0 20px; // Создает безопасные отступы по бокам
+}
+
+
+//

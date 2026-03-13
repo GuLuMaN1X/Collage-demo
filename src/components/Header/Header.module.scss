@@ -1,0 +1,122 @@
+@import '../../styles/variables';
+
+.header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .nav__list {
+        display: flex; // ВОТ ТУТ МАГИЯ: ссылки встанут в ряд
+        gap: 35px; // Расстояние между ссылками
+        font-size: $font-size-l;
+        color: $clr-primary-black;
+        font-weight: 400;
+        font-family: $family-primary;
+        letter-spacing: -0.02em; // Попробуй чуть-чуть «сжать» буквы, как в дизайне
+        line-height: 1.2; // Часто решает проблему «некрасивости»
+
+        a {
+            transition: color 0.2s ease;
+
+            &:hover {
+                color: $clr-primary-red; // меняется цвет текста
+            }
+        }
+    }
+}
+
+.header__inner-mobile {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .burger {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 30px;
+        height: 22px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        padding: 0;
+        z-index: 1001;
+    }
+
+    .burger-line {
+        width: 100%;
+        height: 3px;
+        background-color: #000;
+        border-radius: 3px;
+        transition: all 0.3s;
+    }
+
+    // Мобильное меню
+    .mobile-nav {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 80%;
+        max-width: 300px;
+        height: 100vh;
+        background-color: #fff;
+        box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+        transition: left 0.5s ease;
+        z-index: 1000;
+        padding: 80px 20px 20px;
+    }
+
+    .mobile-nav.open {
+        left: 0;
+    }
+
+    .mobile-nav__list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .mobile-nav__list a {
+        gap: 35px; // Расстояние между ссылками
+        font-size: $font-size-l;
+        color: $clr-primary-black;
+        font-weight: 400;
+        font-family: $family-primary;
+        letter-spacing: -0.02em; // Попробуй чуть-чуть «сжать» буквы, как в дизайне
+        line-height: 1.2; // Часто решает проблему «некрасивости»
+    }
+
+    .burger-line.open:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+
+    .burger-line.open:nth-child(2) {
+        opacity: 0;
+    }
+
+    .burger-line.open:nth-child(3) {
+        transform: rotate(-45deg) translate(8px, -8px);
+    }
+}
+
+@media (max-width: 600px) {
+    .header__inner {
+        display: none;
+    }
+
+    .header__inner-mobile {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+    }
+}
+
+@media (min-width: 601px) {
+    .header__inner-mobile {
+        display: none;
+    }
+}
